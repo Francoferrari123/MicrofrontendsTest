@@ -1,0 +1,28 @@
+.mf-banner {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.75rem 1rem;
+  border-radius: 12px;
+  border: 1px solid #1f2937;
+  background: rgba(30, 64, 175, 0.15);
+}
+
+.mf-one {
+  border-color: #1d4ed8;
+}
+
+.mf-highlight {
+  font-weight: 600;
+}
+
+.mf-grid {
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+}
+
+.mf-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.75rem;
+}

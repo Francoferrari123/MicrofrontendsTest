@@ -1,0 +1,150 @@
+.app-shell {
+  min-height: 100vh;
+  background: radial-gradient(circle at top, #1f2937 0%, #0f172a 55%, #0b1120 100%);
+  color: #e2e8f0;
+}
+
+.app-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 1.5rem 2.5rem;
+  border-bottom: 1px solid #1f2937;
+  background: rgba(15, 23, 42, 0.85);
+  backdrop-filter: blur(12px);
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+}
+
+.brand-name {
+  font-size: 1.1rem;
+}
+
+.selector {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+  min-width: 220px;
+}
+
+.selector-label {
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: #94a3b8;
+}
+
+.auth-panel {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+}
+
+.app-main {
+  padding: 2rem 2.5rem 3rem;
+  display: flex;
+  justify-content: center;
+}
+
+.shared-card {
+  background: rgba(15, 23, 42, 0.9);
+  border: 1px solid #1f2937;
+  border-radius: 16px;
+  padding: 1.75rem;
+  box-shadow: 0 18px 36px rgba(15, 23, 42, 0.35);
+  width: min(960px, 100%);
+}
+
+.shared-grid {
+  display: grid;
+  gap: 1.5rem;
+}
+
+.shared-title {
+  margin: 0 0 0.5rem;
+  font-size: 1.5rem;
+  font-weight: 600;
+}
+
+.shared-muted {
+  color: #94a3b8;
+}
+
+.shared-pill {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.15rem 0.65rem;
+  border-radius: 999px;
+  font-size: 0.75rem;
+  background: #1e293b;
+  color: #e2e8f0;
+  border: 1px solid #334155;
+}
+
+.shared-input {
+  border-radius: 10px;
+  border: 1px solid #334155;
+  background: #0f172a;
+  color: #e2e8f0;
+  padding: 0.55rem 0.75rem;
+  font-size: 0.95rem;
+  min-width: 160px;
+}
+
+.shared-input:focus {
+  outline: 2px solid rgba(56, 189, 248, 0.6);
+  border-color: #38bdf8;
+}
+
+.shared-button {
+  border-radius: 10px;
+  border: none;
+  padding: 0.55rem 1rem;
+  font-weight: 600;
+  background: linear-gradient(135deg, #38bdf8, #2563eb);
+  color: #0f172a;
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.shared-button.secondary {
+  background: transparent;
+  border: 1px solid #334155;
+  color: #e2e8f0;
+}
+
+.shared-button:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 12px 24px rgba(37, 99, 235, 0.3);
+}
+
+.shared-button.secondary:hover {
+  box-shadow: none;
+}
+
+.shared-stat {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  padding: 0.75rem;
+  border-radius: 12px;
+  border: 1px solid #1f2937;
+  background: rgba(30, 41, 59, 0.5);
+}
+
+.shared-stat strong {
+  font-size: 1.25rem;
+}
+
